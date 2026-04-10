@@ -4,11 +4,11 @@
   set align(center + horizon)
 
   v(0.1cm)
-  image("images/nuist.png", height: 1.5cm)
+  image("assets/nuist_text.png", height: 1.5cm)
   v(0.8cm)
   text(size: 24pt)[本科毕业课程设计]
   v(0.8cm)
-  image("images/logo.png", width: 4.2cm)
+  image("assets/nuist_logo.png", width: 4.2cm)
   v(1.5cm)
 
   set block(width: 70%)
